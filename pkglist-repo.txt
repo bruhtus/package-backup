@@ -33,6 +33,7 @@ imv
 jq
 libnotify
 libreoffice-fresh
+librewolf
 linux
 linux-firmware
 linux-headers
