@@ -89,6 +89,7 @@ xorg-fonts-100dpi
 xorg-fonts-75dpi
 xorg-iceauth
 xorg-mkfontscale
+xorg-server
 xorg-server-xvfb
 xorg-sessreg
 xorg-xbacklight
